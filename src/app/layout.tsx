@@ -14,7 +14,6 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: { default: `Consultoría de IA para pymes en España · ${SITE.name}`, template: `%s · ${SITE.name}` },
   description: SITE.description,
-  alternates: { canonical: "/" },
   openGraph: {
     ...OG_BASE,
     url: "/",

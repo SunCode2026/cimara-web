@@ -2,12 +2,12 @@
 
 export const SITE = {
   name: "CIMARA",
-  url: "https://cimara.ai",
-  email: "hola@cimara.ai", // PENDIENTE: confirmar buzón real
+  url: "https://cimara.es",
+  email: "contacto@cimara.es",
   linkedin: "https://www.linkedin.com/company/cimara", // PENDIENTE: confirmar URL
   claim: "De los datos a la decisión.",
   description:
-    "Consultoría de IA para pymes en España. Te decimos dónde la IA aporta valor, diseñamos el plan, elegimos contigo a los proveedores y dirigimos el proyecto hasta que da resultados.",
+    "Consultoría de IA para pymes en España: te decimos dónde la IA aporta valor, diseñamos el plan y dirigimos el proyecto hasta que da resultados.",
 };
 
 export const NAV = [
