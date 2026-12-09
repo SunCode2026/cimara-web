@@ -2,7 +2,28 @@ import { validateContact, type ContactData } from "@/lib/contact";
 
 const MAX_BYTES = 16_000; // el formulario completo ocupa muy por debajo
 
+// Límite de envíos por IP: 5 cada 10 minutos.
+// ponytail: memoria de cada instancia de Vercel, frena abusos simples pero no un ataque repartido;
+// pasar a Vercel Firewall (regla de rate limit) o a un almacén compartido si llega spam real.
+const WINDOW_MS = 10 * 60_000;
+const MAX_PER_WINDOW = 5;
+const hits = new Map<string, number[]>();
+
+function tooMany(ip: string) {
+  const now = Date.now();
+  const recent = (hits.get(ip) ?? []).filter((t) => now - t < WINDOW_MS);
+  recent.push(now);
+  hits.set(ip, recent);
+  if (hits.size > 5_000) hits.clear(); // que la memoria no crezca sin límite
+  return recent.length > MAX_PER_WINDOW;
+}
+
 export async function POST(request: Request) {
+  const ip = request.headers.get("x-forwarded-for")?.split(",")[0].trim() || "local";
+  if (tooMany(ip)) {
+    return Response.json({ error: "Demasiados envíos. Inténtalo de nuevo en unos minutos." }, { status: 429, headers: { "Retry-After": "600" } });
+  }
+
   // Solo desde nuestra propia web: corta envíos de otros sitios (CSRF) y bots básicos.
   const origin = request.headers.get("origin");
   const host = request.headers.get("host");

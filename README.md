@@ -34,11 +34,12 @@ Google tarda de unos días a un par de semanas en mostrar la web. Por la marca (
 ## Seguridad
 
 - Cabeceras en `next.config.ts`: CSP, HSTS, `X-Frame-Options`, `nosniff`, `Referrer-Policy` y `Permissions-Policy`.
-- `/api/contact`: solo acepta JSON de la propia web, con tamaño acotado, validación de tipos y una trampa para bots.
+- `/api/contact`: solo acepta JSON de la propia web, con tamaño acotado, validación de tipos, una trampa para bots y un máximo de 5 envíos por IP cada 10 minutos.
+- `/.well-known/security.txt` con el contacto para avisos de seguridad (renovar la fecha `Expires` antes de que caduque).
 - Comprueba la nota en securityheaders.com y ssllabs.com/ssltest una vez publicada.
 
 ## Pendiente antes de publicar
 
-- Datos de la empresa en `src/lib/legal.ts` (marcados PENDIENTE) y buzón real en `src/lib/content.ts`.
+- Datos de la empresa en `src/lib/legal.ts` (marcados PENDIENTE).
 - Envío del formulario: hoy valida pero no manda el correo. Conectar un proveedor (p. ej. Resend) en `src/app/api/contact/route.ts`.
 - Cifras de Resultados en `src/lib/content.ts`: sustituir por datos reales.
