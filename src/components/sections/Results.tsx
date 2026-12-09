@@ -57,7 +57,7 @@ export function Results() {
           index="05"
           label="Resultados"
           title="Lo que no se mide, no se promete."
-          lead="Cada sistema arranca con una línea base y unos indicadores acordados contigo. Estos son los resultados habituales al automatizar con IA en una pyme."
+          lead="Cada proyecto arranca con una línea base y unos indicadores acordados contigo. Estos son los resultados habituales al aplicar IA en una pyme."
         />
 
         <dl className="mt-16 grid border-t border-line sm:grid-cols-2 lg:mt-24 lg:grid-cols-4">

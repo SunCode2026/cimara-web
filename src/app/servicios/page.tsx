@@ -6,7 +6,7 @@ import { ServiceIndex } from "@/components/ServiceIndex";
 import { CtaBand } from "@/components/CtaBand";
 import { Reveal } from "@/components/ui";
 
-export const metadata = pageMeta("Servicios de IA y automatización para pymes", "Automatización de procesos, agentes de IA, integración con tu ERP y CRM, análisis de datos y seguimiento post-implantación para pymes de toda España.", "/servicios");
+export const metadata = pageMeta("Servicios de consultoría de IA para pymes", "Diagnóstico de IA, hoja de ruta, selección de proveedores, dirección de proyecto y formación para pymes de toda España.", "/servicios");
 
 function List({ title, items }: { title: string; items: string[] }) {
   return (
@@ -30,8 +30,8 @@ export default function ServiciosPage() {
       <JsonLd data={breadcrumb("Servicios", "/servicios")} />
       <PageHero
         label="Servicios"
-        title="Sistemas útiles, no demos."
-        lead="Cinco formas de llevar la IA al día a día de tu empresa. Empezamos siempre por un diagnóstico: te decimos dónde aporta valor y dónde no merece la pena."
+        title="Criterio antes que tecnología."
+        lead="Cinco formas de acompañarte, del primer análisis a los resultados. No vendemos software ni cobramos de proveedores: empezamos siempre por un diagnóstico y te decimos dónde la IA aporta valor y dónde no."
       />
 
       <div className="wrap grid gap-16 pb-12 lg:grid-cols-12 lg:gap-6">

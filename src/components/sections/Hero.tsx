@@ -45,7 +45,7 @@ export function Hero() {
       <div ref={content} className="wrap pb-16 md:pb-24">
         {/* SEO: la H1 lleva la búsqueda principal con el aspecto de etiqueta; el claim de marca se mantiene como titular visual. */}
         <h1 id="hero-title" className="label font-sans [word-spacing:normal] animate-rise" style={rise(100)}>
-          Consultoría de IA y automatización para pymes
+          Consultoría de IA para pymes
         </h1>
         <p className="mt-6 max-w-[11ch] font-display text-display-xl font-medium text-balance">
           <span className="block animate-rise-y" style={rise(0)}>De los datos</span>
@@ -54,8 +54,8 @@ export function Hero() {
           </span>
         </p>
         <p className="mt-8 max-w-[36rem] text-lead text-text-2 animate-rise" style={rise(380)}>
-          Automatizamos procesos e incorporamos sistemas de IA útiles en pymes de toda España. Menos tareas repetitivas.
-          Más tiempo para lo que hace crecer tu negocio.
+          Ayudamos a pymes de toda España a decidir dónde invertir en IA y a ponerla en marcha con criterio. Menos tareas
+          repetitivas. Más tiempo para lo que hace crecer tu negocio.
         </p>
         <div className="mt-10 flex flex-wrap gap-3 animate-rise" style={rise(480)}>
           <Button href="/#contacto">Agenda una consultoría</Button>
