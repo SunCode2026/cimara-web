@@ -21,6 +21,18 @@ npm run build   # comprobación antes de publicar
 
    Borra antes cualquier otro registro A o CNAME de `@` y `www` (los del aparcamiento del registrador). El HTTPS lo emite Vercel solo cuando el DNS se propaga (de minutos a unas horas).
 
+## Formulario de contacto
+
+Cada solicitud llega a `contacto@cimara.es` por el SMTP de Hostinger (`src/lib/mail.ts`), con el visitante como «Responder a».
+
+En Vercel → *Settings → Environment Variables*, añade para **Production**:
+
+| Nombre          | Valor                                        |
+|-----------------|----------------------------------------------|
+| `SMTP_PASSWORD` | la contraseña del buzón `contacto@cimara.es` |
+
+Después, *Deployments → Redeploy*. Sin esa variable, en producción el formulario muestra error en vez de perder la solicitud; en local se puede probar sin enviar nada.
+
 ## Indexar en Google
 
 1. **Search Console** (search.google.com/search-console) → *Añadir propiedad* → **Dominio** → `cimara.es`.
@@ -41,5 +53,4 @@ Google tarda de unos días a un par de semanas en mostrar la web. Por la marca (
 ## Pendiente antes de publicar
 
 - Datos de la empresa en `src/lib/legal.ts` (marcados PENDIENTE).
-- Envío del formulario: hoy valida pero no manda el correo. Conectar un proveedor (p. ej. Resend) en `src/app/api/contact/route.ts`.
 - Cifras de Resultados en `src/lib/content.ts`: sustituir por datos reales.

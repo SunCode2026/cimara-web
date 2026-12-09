@@ -10,7 +10,7 @@ export const COMPANY: Record<"legalName" | "taxId" | "address" | "registry" | "e
   address: null, // Domicilio social completo
   registry: null, // Datos de inscripción en el Registro Mercantil (si es sociedad)
   email: SITE.email, // Email de contacto para asuntos legales y de privacidad
-  hosting: null, // Proveedor de alojamiento y del servicio de email
+  hosting: "Vercel Inc. (alojamiento de la web) y Hostinger International Ltd. (dominio y correo electrónico)", // Proveedores de alojamiento y email
 };
 
 export const LEGAL_UPDATED = "23 de octubre de 2026";

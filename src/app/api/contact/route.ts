@@ -1,4 +1,5 @@
 import { validateContact, type ContactData } from "@/lib/contact";
+import { sendContact } from "@/lib/mail";
 
 const MAX_BYTES = 16_000; // el formulario completo ocupa muy por debajo
 
@@ -50,8 +51,22 @@ export async function POST(request: Request) {
   const errors = validateContact(data);
   if (Object.keys(errors).length) return Response.json({ errors }, { status: 422 });
 
-  // ponytail: sin proveedor de email todavía; conectar Resend (u otro) aquí cuando haya buzón y dominio verificados.
-  // Sin datos personales en los logs (RGPD).
-  console.info("[contacto] solicitud válida recibida");
+  // Sin SMTP configurado (desarrollo local): no se envía nada, pero el formulario se puede probar.
+  if (!process.env.SMTP_PASSWORD) {
+    if (process.env.VERCEL_ENV === "production") {
+      console.error("[contacto] falta SMTP_PASSWORD: la solicitud no se ha enviado");
+      return Response.json({ error: "No se ha podido enviar." }, { status: 500 });
+    }
+    console.info("[contacto] solicitud válida (sin SMTP: no se envía)");
+    return Response.json({ ok: true });
+  }
+
+  try {
+    await sendContact(data as ContactData);
+  } catch (err) {
+    // Sin datos personales en los logs (RGPD): solo el motivo técnico.
+    console.error("[contacto] fallo al enviar:", (err as Error).message);
+    return Response.json({ error: "No se ha podido enviar." }, { status: 502 });
+  }
   return Response.json({ ok: true });
 }
