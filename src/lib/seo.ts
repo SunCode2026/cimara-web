@@ -7,7 +7,7 @@ export const OG_BASE: NonNullable<Metadata["openGraph"]> & { type: "website" } =
   type: "website",
   locale: "es_ES",
   siteName: SITE.name,
-  images: [{ url: "/og.png", width: 1200, height: 630, alt: "CIMARA, consultoría de IA y automatización: «De los datos a la decisión», junto al símbolo de puntos que forman una cima." }],
+  images: [{ url: "/og.png", width: 1200, height: 630, alt: "CIMARA, consultoría de IA: «De los datos a la decisión», junto al símbolo de puntos que forman una cima." }],
 };
 
 /** Metadatos de una página interior: título, descripción, canonical y Open Graph coherentes. */
