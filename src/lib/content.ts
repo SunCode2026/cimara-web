@@ -2,8 +2,8 @@
 
 export const SITE = {
   name: "CIMARA",
-  url: "https://cimara.ai",
-  email: "hola@cimara.ai", // PENDIENTE: confirmar buzón real
+  url: "https://cimara.es",
+  email: "hola@cimara.es", // PENDIENTE: confirmar buzón real
   linkedin: "https://www.linkedin.com/company/cimara", // PENDIENTE: confirmar URL
   claim: "De los datos a la decisión.",
   description:

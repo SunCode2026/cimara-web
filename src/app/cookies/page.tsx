@@ -5,7 +5,7 @@ import { CONSENT_COOKIE } from "@/lib/consent";
 import { LegalPage } from "@/components/Legal";
 import { CookieSettingsButton } from "@/components/CookieSettingsButton";
 
-export const metadata = pageMeta("Política de cookies", "Qué cookies usa cimara.ai, para qué sirven y cómo cambiar tus preferencias.", "/cookies");
+export const metadata = pageMeta("Política de cookies", "Qué cookies usa cimara.es, para qué sirven y cómo cambiar tus preferencias.", "/cookies");
 
 export default function CookiesPage() {
   return (

@@ -1,9 +1,24 @@
 import { validateContact, type ContactData } from "@/lib/contact";
 
+const MAX_BYTES = 16_000; // el formulario completo ocupa muy por debajo
+
 export async function POST(request: Request) {
+  // Solo desde nuestra propia web: corta envíos de otros sitios (CSRF) y bots básicos.
+  const origin = request.headers.get("origin");
+  const host = request.headers.get("host");
+  if (!origin || !host || origin.replace(/^https?:\/\//, "") !== host) {
+    return Response.json({ error: "Origen no permitido." }, { status: 403 });
+  }
+  if (!request.headers.get("content-type")?.includes("application/json")) {
+    return Response.json({ error: "Solicitud no válida." }, { status: 415 });
+  }
+
   let data: Partial<ContactData>;
   try {
-    data = await request.json();
+    const body = await request.text();
+    if (body.length > MAX_BYTES) return Response.json({ error: "Solicitud demasiado grande." }, { status: 413 });
+    data = JSON.parse(body);
+    if (!data || typeof data !== "object") throw new Error();
   } catch {
     return Response.json({ error: "Solicitud no válida." }, { status: 400 });
   }

@@ -1,36 +1,44 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# CIMARA · web
 
-## Getting Started
-
-First, run the development server:
+Next.js 16 + TypeScript + Tailwind. Web estática con una sola ruta de servidor (`/api/contact`).
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev     # http://localhost:3000
+npm run build   # comprobación antes de publicar
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Publicar en Vercel con cimara.es
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. **Proyecto:** en vercel.com → *Add New → Project* → importa `SunCode2026/cimara-web`. No hace falta configurar nada: detecta Next.js. Cada fusión en `main` se publica sola; cada pull request tiene su vista previa (que no se indexa en Google).
+2. **Dominio:** *Settings → Domains* → añade `cimara.es` y `www.cimara.es`. Marca `cimara.es` como principal y que `www` redirija a él.
+3. **DNS** (en el panel de tu registrador; usa los valores exactos que muestre Vercel si difieren):
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+   | Tipo  | Nombre | Valor                  |
+   |-------|--------|------------------------|
+   | A     | @      | `76.76.21.21`          |
+   | CNAME | www    | `cname.vercel-dns.com` |
 
-## Learn More
+   Borra antes cualquier otro registro A o CNAME de `@` y `www` (los del aparcamiento del registrador). El HTTPS lo emite Vercel solo cuando el DNS se propaga (de minutos a unas horas).
 
-To learn more about Next.js, take a look at the following resources:
+## Indexar en Google
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+1. **Search Console** (search.google.com/search-console) → *Añadir propiedad* → **Dominio** → `cimara.es`.
+2. Google te da un registro **TXT**: añádelo en el DNS del registrador y pulsa *Verificar*. Así no hace falta tocar el código.
+3. *Sitemaps* → envía `https://cimara.es/sitemap.xml`.
+4. *Inspección de URLs* → pega `https://cimara.es/` → *Solicitar indexación*. Repite con `/servicios`, `/sobre-cimara` y `/contacto`.
+5. Opcional: lo mismo en Bing Webmaster Tools (puede importar la propiedad desde Search Console).
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Google tarda de unos días a un par de semanas en mostrar la web. Por la marca («CIMARA») suele aparecer antes que por búsquedas genéricas.
 
-## Deploy on Vercel
+## Seguridad
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- Cabeceras en `next.config.ts`: CSP, HSTS, `X-Frame-Options`, `nosniff`, `Referrer-Policy` y `Permissions-Policy`.
+- `/api/contact`: solo acepta JSON de la propia web, con tamaño acotado, validación de tipos y una trampa para bots.
+- Comprueba la nota en securityheaders.com y ssllabs.com/ssltest una vez publicada.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Pendiente antes de publicar
+
+- Datos de la empresa en `src/lib/legal.ts` (marcados PENDIENTE) y buzón real en `src/lib/content.ts`.
+- Envío del formulario: hoy valida pero no manda el correo. Conectar un proveedor (p. ej. Resend) en `src/app/api/contact/route.ts`.
+- Cifras de Resultados en `src/lib/content.ts`: sustituir por datos reales.
