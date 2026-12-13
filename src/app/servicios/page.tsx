@@ -29,7 +29,7 @@ export default function ServiciosPage() {
     <>
       <JsonLd data={breadcrumb("Servicios", "/servicios")} />
       <PageHero
-        label="Servicios"
+        h1="Servicios de consultoría de IA para pymes"
         title="Criterio antes que tecnología."
         lead="Cinco formas de acompañarte, del primer análisis a los resultados. No vendemos software ni cobramos de proveedores: empezamos siempre por un diagnóstico y te decimos dónde la IA aporta valor y dónde no."
       />

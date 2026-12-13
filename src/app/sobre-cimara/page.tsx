@@ -27,7 +27,7 @@ export default function SobrePage() {
     <>
       <JsonLd data={breadcrumb("Sobre CIMARA", "/sobre-cimara")} />
       <PageHero
-        label="Sobre CIMARA"
+        h1="Sobre CIMARA, consultoría de IA para pymes"
         title={
           <>
             IA aplicada con criterio<span className="cima-dot">.</span>

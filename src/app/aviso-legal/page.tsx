@@ -4,7 +4,7 @@ import { COMPANY, LEGAL_UPDATED } from "@/lib/legal";
 import { SITE } from "@/lib/content";
 import { Datum, LegalPage } from "@/components/Legal";
 
-export const metadata = pageMeta("Aviso legal", "Aviso legal de cimara.ai conforme a la Ley 34/2002 de servicios de la sociedad de la información.", "/aviso-legal");
+export const metadata = pageMeta("Aviso legal", "Aviso legal de cimara.es conforme a la Ley 34/2002 de servicios de la sociedad de la información.", "/aviso-legal");
 
 export default function AvisoLegalPage() {
   const c = COMPANY;

@@ -19,7 +19,7 @@ export default function ContactoPage() {
     <>
       <JsonLd data={breadcrumb("Contacto", "/contacto")} />
       <PageHero
-        label="Contacto"
+        h1="Contacto: consultoría de IA para tu pyme"
         title={
           <>
             Hablemos de tu empresa<span className="cima-dot">.</span>

@@ -7,7 +7,10 @@ import { Audience } from "@/components/sections/Audience";
 import { Results } from "@/components/sections/Results";
 import { Faq } from "@/components/sections/Faq";
 import { FinalCta } from "@/components/sections/FinalCta";
+import type { Metadata } from "next";
 import { FAQ_PAGE, jsonLd } from "@/lib/seo";
+
+export const metadata: Metadata = { alternates: { canonical: "/" } };
 
 export default function Home() {
   return (

@@ -1,5 +1,8 @@
+import type { Metadata } from "next";
 import { Button } from "@/components/Button";
 import { SummitMark } from "@/components/SummitMark";
+
+export const metadata: Metadata = { title: "Página no encontrada" };
 
 export default function NotFound() {
   return (

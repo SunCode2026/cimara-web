@@ -21,7 +21,7 @@ export function pageMeta(title: string, description: string, path: string): Meta
 }
 
 /** Fecha de la última revisión del contenido, para `lastmod` del sitemap. Actualizar al cambiar textos. */
-export const CONTENT_UPDATED = "2026-10-29";
+export const CONTENT_UPDATED = "2026-12-09";
 
 /** Rutas indexables, para el sitemap. */
 export const ROUTES = ["/", "/servicios", "/sobre-cimara", "/contacto", "/aviso-legal", "/privacidad", "/cookies"];
@@ -44,7 +44,7 @@ export const ORGANIZATION = {
       sameAs: [SITE.linkedin],
       areaServed: { "@type": "Country", name: "España" },
       ...(COMPANY.address && { address: COMPANY.address }),
-      knowsAbout: ["Inteligencia artificial", "Automatización de procesos", "Agentes de IA", "Análisis de datos", "Digitalización de pymes"],
+      knowsAbout: ["Consultoría de inteligencia artificial", "Estrategia de IA", "Automatización de procesos", "Selección de proveedores tecnológicos", "Digitalización de pymes"],
       makesOffer: SERVICES.map((s) => ({
         "@type": "Offer",
         itemOffered: { "@type": "Service", name: s.title, description: s.text, url: `${SITE.url}/servicios#${s.slug}` },
