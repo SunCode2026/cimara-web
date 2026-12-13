@@ -21,7 +21,7 @@ export function pageMeta(title: string, description: string, path: string): Meta
 }
 
 /** Fecha de la última revisión del contenido, para `lastmod` del sitemap. Actualizar al cambiar textos. */
-export const CONTENT_UPDATED = "2026-12-09";
+export const CONTENT_UPDATED = "2026-12-13";
 
 /** Rutas indexables, para el sitemap. */
 export const ROUTES = ["/", "/servicios", "/sobre-cimara", "/contacto", "/aviso-legal", "/privacidad", "/cookies"];

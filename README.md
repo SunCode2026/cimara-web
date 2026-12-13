@@ -11,7 +11,7 @@ npm run build   # comprobación antes de publicar
 ## Publicar en Vercel con cimara.es
 
 1. **Proyecto:** en vercel.com → *Add New → Project* → importa `SunCode2026/cimara-web`. No hace falta configurar nada: detecta Next.js. Cada fusión en `main` se publica sola; cada pull request tiene su vista previa (que no se indexa en Google).
-2. **Dominio:** *Settings → Domains* → añade `cimara.es` y `www.cimara.es`. Marca `cimara.es` como principal y que `www` redirija a él.
+2. **Dominio:** *Settings → Domains* → añade `cimara.es` y `www.cimara.es`. Marca `www.cimara.es` como principal y que `cimara.es` redirija a él (la web declara `www` como dirección oficial en `src/lib/content.ts`).
 3. **DNS** (en el panel de tu registrador; usa los valores exactos que muestre Vercel si difieren):
 
    | Tipo  | Nombre | Valor                  |
@@ -37,8 +37,8 @@ Después, *Deployments → Redeploy*. Sin esa variable, en producción el formul
 
 1. **Search Console** (search.google.com/search-console) → *Añadir propiedad* → **Dominio** → `cimara.es`.
 2. Google te da un registro **TXT**: añádelo en el DNS del registrador y pulsa *Verificar*. Así no hace falta tocar el código.
-3. *Sitemaps* → envía `https://cimara.es/sitemap.xml`.
-4. *Inspección de URLs* → pega `https://cimara.es/` → *Solicitar indexación*. Repite con `/servicios`, `/sobre-cimara` y `/contacto`.
+3. *Sitemaps* → envía `https://www.cimara.es/sitemap.xml`.
+4. *Inspección de URLs* → pega `https://www.cimara.es/` → *Solicitar indexación*. Repite con `/servicios`, `/sobre-cimara` y `/contacto`.
 5. Opcional: lo mismo en Bing Webmaster Tools (puede importar la propiedad desde Search Console).
 
 Google tarda de unos días a un par de semanas en mostrar la web. Por la marca («CIMARA») suele aparecer antes que por búsquedas genéricas.
