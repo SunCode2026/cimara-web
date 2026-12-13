@@ -35,8 +35,8 @@ export function Services() {
           id="servicios-title"
           index="02"
           label="Servicios"
-          title="Sistemas útiles, no demos."
-          lead="Te decimos dónde la IA aporta valor y dónde no merece la pena. Y después lo construimos."
+          title="Criterio antes que tecnología."
+          lead="Te decimos dónde la IA aporta valor y dónde no merece la pena. Y te acompañamos hasta que da resultados."
         />
 
         <ul className="mt-16 grid gap-3 md:grid-cols-2 lg:mt-24 lg:grid-cols-6">

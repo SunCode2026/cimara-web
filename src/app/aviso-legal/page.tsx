@@ -35,7 +35,7 @@ export default function AvisoLegalPage() {
 
       <h2>2. Objeto</h2>
       <p>
-        Este sitio web informa sobre los servicios de consultoría de inteligencia artificial y automatización de CIMARA y permite
+        Este sitio web informa sobre los servicios de consultoría de inteligencia artificial de CIMARA y permite
         contactar con nosotros. El acceso y la navegación implican la aceptación de este aviso legal.
       </p>
 

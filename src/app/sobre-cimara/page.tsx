@@ -5,7 +5,7 @@ import { SummitScrub } from "@/components/SummitScrub";
 import { CtaBand } from "@/components/CtaBand";
 import { Reveal } from "@/components/ui";
 
-export const metadata = pageMeta("Sobre nosotros: consultoría de IA para pymes", "CIMARA es una consultoría de IA y automatización para pymes en España. IA aplicada con criterio: sistemas útiles, medibles y pensados para el día a día.", "/sobre-cimara");
+export const metadata = pageMeta("Sobre nosotros: consultoría de IA para pymes", "CIMARA es una consultoría de IA para pymes en España. IA aplicada con criterio: sistemas útiles, medibles y pensados para el día a día.", "/sobre-cimara");
 
 // Propósito, promesa y personalidad: Manual de identidad 1.0, apartado 01.
 const PILLARS = [
@@ -16,10 +16,10 @@ const PILLARS = [
 
 // Tono de voz: Manual de identidad 1.0, apartado 09.
 const PRINCIPLES = [
-  { title: "Claros", quote: "Automatizamos la facturación para que tu equipo recupere horas cada semana." },
+  { title: "Claros", quote: "Te decimos qué automatizar primero para que tu equipo recupere horas cada semana." },
   { title: "Precisos", quote: "Te decimos dónde la IA aporta valor y dónde no merece la pena." },
   { title: "Cercanos", quote: "Te acompañamos desde el primer análisis hasta que el sistema funciona." },
-  { title: "Seguros, sin arrogancia", quote: "Medimos el impacto de cada sistema que ponemos en marcha." },
+  { title: "Seguros, sin arrogancia", quote: "Medimos el impacto de cada proyecto que dirigimos." },
 ];
 
 export default function SobrePage() {
@@ -33,7 +33,7 @@ export default function SobrePage() {
             IA aplicada con criterio<span className="cima-dot">.</span>
           </>
         }
-        lead="Somos una consultoría de inteligencia artificial y automatización. Ayudamos a pymes a incorporar sistemas útiles que se notan en el día a día."
+        lead="Somos una consultoría de inteligencia artificial. Ayudamos a pymes a decidir dónde aplicar la IA y a ponerla en marcha con criterio, con resultados que se notan en el día a día."
       />
 
       <section aria-labelledby="nombre-title" className="wrap section-y grid items-center gap-16 border-t border-line lg:grid-cols-12 lg:gap-6">

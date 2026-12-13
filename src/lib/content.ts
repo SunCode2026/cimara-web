@@ -7,7 +7,7 @@ export const SITE = {
   linkedin: "https://www.linkedin.com/company/cimara", // PENDIENTE: confirmar URL
   claim: "De los datos a la decisión.",
   description:
-    "Consultoría de IA para pymes en España. Automatizamos procesos, creamos agentes de IA y los integramos con tus herramientas, con resultados que se miden.",
+    "Consultoría de IA para pymes en España. Te decimos dónde la IA aporta valor, diseñamos el plan, elegimos contigo a los proveedores y dirigimos el proyecto hasta que da resultados.",
 };
 
 export const NAV = [
@@ -34,88 +34,88 @@ export const PROBLEMS = [
 /** `text`: resumen para la home. `lead`, `includes` y `examples`: detalle en /servicios. */
 export const SERVICES = [
   {
-    slug: "automatizacion",
-    title: "Automatización de procesos",
-    text: "Facturación, altas, informes, conciliaciones. Lo repetitivo pasa a hacerse solo, sin errores y con trazabilidad.",
-    lead: "Identificamos las tareas que tu equipo repite cada día y las convertimos en procesos que funcionan solos. Con registro de cada paso y una persona que valida lo importante.",
+    slug: "diagnostico",
+    title: "Diagnóstico de IA",
+    text: "Analizamos tus procesos y tus datos y te decimos dónde la IA aporta valor y dónde no merece la pena.",
+    lead: "Antes de invertir en IA, hay que saber dónde compensa. Revisamos cómo trabaja tu equipo, qué datos tienes y dónde se pierde el tiempo, y te entregamos un informe claro con las oportunidades priorizadas.",
     includes: [
-      "Mapa del proceso actual y de dónde se pierde el tiempo",
-      "Flujos automáticos entre correo, documentos y tus aplicaciones",
-      "Lectura de facturas, albaranes y formularios con IA",
-      "Alertas y validación humana en los puntos críticos",
+      "Mapa de procesos y de dónde se pierde el tiempo",
+      "Revisión del estado y la calidad de tus datos",
+      "Oportunidades priorizadas por impacto y esfuerzo",
+      "Qué no merece la pena, y por qué",
     ],
-    examples: ["Facturación y conciliación bancaria", "Altas de clientes y proveedores", "Informes periódicos que se generan solos"],
+    examples: ["Diagnóstico del área de administración", "Revisión de la atención al cliente", "Estado de los datos comerciales"],
   },
   {
-    slug: "agentes",
-    title: "Agentes y asistentes de IA",
-    text: "Asistentes que responden, clasifican y redactan con tus datos y tus reglas. Siempre con una persona al mando.",
-    lead: "Asistentes que trabajan con la información de tu empresa: responden, clasifican, redactan y ejecutan tareas sencillas. Con límites claros y traspaso a una persona cuando hace falta.",
+    slug: "estrategia",
+    title: "Estrategia y hoja de ruta",
+    text: "Convertimos el diagnóstico en un plan por fases, con inversión, plazos e indicadores para cada una.",
+    lead: "Un plan que tu dirección puede aprobar y tu equipo puede seguir. Definimos qué hacer primero, cuánto cuesta, qué resultado esperar y cómo lo vamos a medir.",
     includes: [
-      "Asistentes internos sobre tus documentos y procedimientos",
-      "Atención al cliente con traspaso a tu equipo",
-      "Agentes que preparan borradores, resúmenes y respuestas",
-      "Reglas, permisos y registro de lo que hace cada agente",
+      "Plan por fases con prioridades y dependencias",
+      "Estimación de inversión y retorno de cada fase",
+      "Indicadores y línea base para medir el impacto",
+      "Riesgos, cumplimiento del RGPD y uso responsable de la IA",
     ],
-    examples: ["Clasificación del correo entrante", "Respuestas a preguntas frecuentes de clientes", "Búsqueda en manuales y documentación interna"],
+    examples: ["Hoja de ruta de IA a 12 meses", "Caso de negocio para la dirección", "Plan de ayudas y subvenciones disponibles"],
   },
   {
-    slug: "integracion",
-    title: "Integración con tus herramientas",
-    text: "Conectamos la IA con tu ERP, CRM, correo y documentos. Sin cambiar de software ni rehacer lo que ya funciona.",
-    lead: "La IA solo es útil si trabaja donde ya trabaja tu equipo. La conectamos con el software que usáis, sin migraciones innecesarias ni herramientas nuevas que aprender.",
+    slug: "proveedores",
+    title: "Selección de herramientas y proveedores",
+    text: "Elegimos contigo la tecnología y el socio adecuados. Sin comisiones y sin casarnos con ninguna marca.",
+    lead: "El mercado de la IA está lleno de promesas. Traducimos tus necesidades a requisitos, comparamos opciones y te ayudamos a elegir con criterio, siempre con independencia: no cobramos de ningún proveedor.",
     includes: [
-      "Conexión con ERP, CRM, correo y almacenamiento de documentos",
-      "Sincronización de datos entre aplicaciones que hoy no se hablan",
-      "Integraciones seguras, con permisos y trazabilidad",
-      "Documentación para que tu equipo técnico pueda mantenerlas",
+      "Requisitos técnicos y funcionales del proyecto",
+      "Comparativa de herramientas y proveedores",
+      "Revisión de propuestas, presupuestos y contratos",
+      "Evaluación de privacidad y seguridad de cada opción",
     ],
-    examples: ["Pedidos del correo directos al ERP", "Datos del CRM enriquecidos automáticamente", "Documentos archivados y etiquetados al llegar"],
+    examples: ["Elegir un asistente de atención al cliente", "Comparar proveedores de automatización", "Revisar una propuesta que ya tienes"],
   },
   {
-    slug: "datos",
-    title: "Análisis de datos",
-    text: "Ordenamos tus datos y los convertimos en cuadros de mando y previsiones que ayudan a decidir.",
-    lead: "Reunimos los datos que hoy están repartidos, los limpiamos y los convertimos en información para decidir: qué está pasando, por qué y qué es probable que pase.",
+    slug: "direccion",
+    title: "Dirección de proyecto",
+    text: "Coordinamos a quien implanta en tu nombre: plazos, calidad y resultados, hasta que el sistema funciona.",
+    lead: "No construimos los sistemas: dirigimos a quien los construye. Somos tu interlocutor técnico frente a los proveedores, para que el proyecto cumpla lo acordado sin que tengas que entender cada detalle.",
     includes: [
-      "Inventario y limpieza de las fuentes de datos",
-      "Cuadros de mando con los indicadores que importan",
-      "Modelos de previsión de demanda, ventas o carga de trabajo",
-      "Consultas en lenguaje natural sobre tus propios datos",
+      "Seguimiento de plazos, presupuesto y alcance",
+      "Validación de cada entrega frente a los requisitos",
+      "Interlocución técnica con proveedores e integradores",
+      "Medición del impacto frente a la línea base",
     ],
-    examples: ["Previsión de ventas por producto", "Seguimiento de márgenes y costes", "Detección de anomalías en pedidos o pagos"],
+    examples: ["Supervisar la automatización de la facturación", "Coordinar la integración con tu ERP", "Validar un piloto antes de extenderlo"],
   },
   {
-    slug: "seguimiento",
-    title: "Seguimiento post-implantación",
-    text: "No te dejamos solo al terminar. Medimos, ajustamos y mejoramos cada sistema para que siga rindiendo.",
-    lead: "Un sistema de IA no se entrega y se olvida. Después de implantarlo seguimos a tu lado: medimos su impacto real, corregimos lo que se desvía y lo adaptamos a medida que tu empresa cambia.",
+    slug: "formacion",
+    title: "Formación y acompañamiento",
+    text: "Formamos a tu equipo para usar la IA con criterio y seguimos a tu lado para que siga rindiendo.",
+    lead: "La IA solo funciona si tu equipo la adopta. Formamos a cada perfil en lo que necesita y revisamos periódicamente los resultados para proponer ajustes y nuevos pasos.",
     includes: [
-      "Revisión periódica de indicadores frente a la línea base",
-      "Ajustes de reglas, instrucciones y automatizaciones",
-      "Soporte directo cuando algo no funciona como debe",
-      "Propuestas de mejora y nuevos procesos a automatizar",
+      "Formación práctica por perfiles y departamentos",
+      "Guías de uso y buenas prácticas internas",
+      "Revisión periódica de indicadores",
+      "Propuestas de mejora y siguientes pasos",
     ],
-    examples: ["Informe mensual de horas ahorradas", "Ajuste del asistente con preguntas nuevas", "Ampliar una automatización a otro departamento"],
+    examples: ["Taller de IA para el equipo directivo", "Formación en herramientas para administración", "Revisión trimestral de resultados"],
   },
 ];
 
 export const METHOD = [
   {
     title: "Diagnóstico",
-    text: "Analizamos tus procesos y tus datos. Detectamos dónde se pierde el tiempo y qué merece automatizarse.",
+    text: "Analizamos tus procesos y tus datos. Detectamos dónde se pierde el tiempo y dónde la IA compensa.",
   },
   {
     title: "Diseño",
-    text: "Definimos la solución, el impacto esperado y cómo lo vamos a medir. Antes de escribir una línea de código.",
+    text: "Definimos el plan, la inversión, el impacto esperado y cómo lo vamos a medir. Antes de contratar nada.",
   },
   {
-    title: "Implantación",
-    text: "Construimos el sistema y lo integramos con tus herramientas. Por fases, sin parar la operación.",
+    title: "Dirección",
+    text: "Elegimos contigo al proveedor y dirigimos la implantación en tu nombre. Por fases, sin parar la operación.",
   },
   {
     title: "Optimización",
-    text: "Medimos, ajustamos y escalamos lo que funciona. Te acompañamos hasta que el sistema funciona solo.",
+    text: "Medimos los resultados, formamos a tu equipo y proponemos los siguientes pasos. Hasta que seáis autónomos.",
   },
 ];
 
@@ -125,14 +125,14 @@ export const AUDIENCE = {
   text: "Sin departamento técnico propio ni tiempo que perder. Soluciones concretas, con retorno claro y sin proyectos interminables.",
   points: [
     "Empezamos por un proceso concreto",
-    "Sobre las herramientas que ya usáis",
+    "Con independencia de cualquier proveedor",
     "Sin necesidad de equipo técnico",
     "Un interlocutor directo de principio a fin",
   ],
 };
 
 /**
- * Valores orientativos de un proyecto de automatización con IA en una pyme.
+ * Valores orientativos de un proyecto de IA en una pyme.
  * PENDIENTE: sustituir por medias reales de proyectos en cuanto existan (publicidad veraz).
  * `value: null` muestra un marcador visible.
  */
@@ -150,11 +150,11 @@ export const FAQS = [
   },
   {
     q: "¿Tengo que cambiar mis herramientas actuales?",
-    a: "Casi nunca. Integramos la IA con el software que ya usáis: ERP, CRM, correo, documentos y hojas de cálculo.",
+    a: "Casi nunca. Priorizamos soluciones que trabajen con el software que ya usáis: ERP, CRM, correo, documentos y hojas de cálculo.",
   },
   {
     q: "¿Qué pasa con la privacidad de mis datos?",
-    a: "Diseñamos cada sistema conforme al RGPD. Elegimos proveedores y configuraciones que no usan tus datos para entrenar modelos y te explicamos dónde se alojan.",
+    a: "Exigimos que cada solución cumpla el RGPD. Al elegir proveedores comprobamos que no usan tus datos para entrenar modelos y te explicamos dónde se alojan.",
   },
   {
     q: "¿Cuánto tarda un proyecto?",
@@ -166,11 +166,11 @@ export const FAQS = [
   },
   {
     q: "¿Cómo sé si merece la pena?",
-    a: "Antes de implantar nada acordamos qué vamos a medir y qué resultado esperamos. Si no compensa, te lo decimos.",
+    a: "Antes de invertir acordamos qué vamos a medir y qué resultado esperamos. Si no compensa, te lo decimos.",
   },
   {
-    q: "¿Seguís después de la implantación?",
-    a: "Sí. La fase de optimización incluye seguimiento, ajustes y formación para que tu equipo sea autónomo.",
+    q: "¿Vosotros desarrolláis los sistemas?",
+    a: "No. Somos consultores: diagnosticamos, diseñamos el plan, te ayudamos a elegir proveedor y dirigimos el proyecto. Así nuestra recomendación es independiente.",
   },
 ];
 
