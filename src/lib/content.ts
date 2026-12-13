@@ -2,7 +2,7 @@
 
 export const SITE = {
   name: "CIMARA",
-  url: "https://cimara.es",
+  url: "https://www.cimara.es",
   email: "contacto@cimara.es",
   linkedin: "https://www.linkedin.com/company/cimara", // PENDIENTE: confirmar URL
   claim: "De los datos a la decisión.",
