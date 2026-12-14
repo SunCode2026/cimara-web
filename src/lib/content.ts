@@ -4,7 +4,8 @@ export const SITE = {
   name: "CIMARA",
   url: "https://www.cimara.es",
   email: "contacto@cimara.es",
-  linkedin: "https://www.linkedin.com/company/cimara", // PENDIENTE: confirmar URL
+  linkedin: "https://www.linkedin.com/company/cimara-es/",
+  instagram: "https://www.instagram.com/cimara.es/",
   claim: "De los datos a la decisión.",
   description:
     "Consultoría de IA para pymes en España: te decimos dónde la IA aporta valor, diseñamos el plan y dirigimos el proyecto hasta que da resultados.",

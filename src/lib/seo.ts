@@ -41,7 +41,7 @@ export const ORGANIZATION = {
       logo: `${SITE.url}/brand/cimara-horizontal.svg`,
       description: SITE.description,
       email: SITE.email,
-      sameAs: [SITE.linkedin],
+      sameAs: [SITE.linkedin, SITE.instagram],
       areaServed: { "@type": "Country", name: "España" },
       ...(COMPANY.address && { address: COMPANY.address }),
       knowsAbout: ["Consultoría de inteligencia artificial", "Estrategia de IA", "Automatización de procesos", "Selección de proveedores tecnológicos", "Digitalización de pymes"],
